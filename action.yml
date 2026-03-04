@@ -1,0 +1,16 @@
+name: Webhook
+author: CoolStudio
+description: Send requests to the provided URLs at any step during the build pipeline.
+
+inputs:
+  urls:
+    description: 'The URLs to send requests to'
+    required: true
+
+outputs:
+  success:
+    description: Whether all requests succeeded (or not), a string containing "true" or "false".
+
+runs:
+  using: 'node24'
+  main: 'main.js'
